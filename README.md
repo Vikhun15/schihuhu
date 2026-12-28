@@ -1,6 +1,8 @@
-# schihuhu
+# Schihu.hu
 
 A web application built with React, TypeScript, React Compiler, and Vite.
+
+Currently isn't available through the `schihu.hu` domain, working out the kinks, bear with us. In the mean time, feel free to create stuff.
 
 ## Prerequisites
 
@@ -96,7 +98,12 @@ npm -v
       git pull
       ```
 
-3. When you are done, you  
+3. When you are done, you can create a pull request, by navigating to the github repo (where you are probably reading this already), searching for your own branch and clicking the "compare & pull request" button.
+
+   ![Creating a Pull Request](/readme_assets/create_pull_request.png "Creating a Pull Request")
+   
+   Then you get to the above page, add a description, assign someone to review it (ig assign me now, Vikhun15, you can also join the reviewers if you want, just let us know what you are pushing) and press "Create pull request". Soon, your branch will be merged and your content will appear on the page itself. 
+
 
 
 ## Project Structure
